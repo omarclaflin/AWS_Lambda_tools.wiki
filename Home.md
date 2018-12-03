@@ -1,6 +1,7 @@
 NEED: If you are using a custom .py file, with python dependencies that you can't !pip in (usually bc they are C-based libraries, like pandas).
 Also, you change this .py file frequently, but don't wish to keep re-zipping the whole package, and/or having to update all your Lambda instances.
 This also allows you to use the editor GUI rather than the S3 uploader -- allowing you direct access/easy editing of whatever parameters your function has. (Again, instead of having to edit the parameters in the zip file).
+Negates the need for copies of zip package, each with different parameters (you can put in unique parameters into this file, directly in the editor, with all your Lambdas pointing at the same lib file -- which you can directly replace with updated copies).
 
 SETUP:
 (1) py file -- your custom library or function 
